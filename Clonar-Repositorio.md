@@ -18,4 +18,4 @@ En esta pagina se mostrara el paso a paso de como clonar un repositorio:
 
 ![2](https://user-images.githubusercontent.com/109100570/185251132-a97a426b-6ef3-471b-a29c-713b63bd5d73.png)
 
-Y asi es como se obtiene una copia de un repositorio 
+Y asi es como se obtiene la copia de un repositorio 
